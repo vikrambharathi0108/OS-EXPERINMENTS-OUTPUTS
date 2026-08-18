@@ -7,12 +7,6 @@
 Ex. No: 1
 Installation of Windows Operating System
 ===========================================
-
-AIM
-To install the Windows Operating System on a computer using bootable installation
-media and verify its successful operation.
-
-PROCEDURE
 Step 1: Create Bootable Installation Media
   1. Download the Windows ISO image from the Microsoft website.
   2. Insert a USB drive (minimum 8 GB capacity).
@@ -65,20 +59,6 @@ System Type:                x64-based PC
 Total Physical Memory:      8,096 MB
 ------------------------------------------------
 
-INFERENCE
-- The Windows Operating System was successfully installed using bootable media.
-- System configuration settings were completed successfully.
-- The installed operating system was verified using Windows command-line utilities.
-- Hardware and network configurations were detected correctly by the operating system.
 
-RESULT
-The Windows Operating System was successfully installed and configured on the
-computer. The installation was verified using system commands, and the system
-was found to be functioning properly.
 
-NOTE: This experiment is a hands-on installation/configuration exercise performed
-on physical/virtual hardware and does not involve compilable source code. There is
-no .c or .sh program associated with this experiment in the manual.
-
-################  OUTPUT  ################
 
